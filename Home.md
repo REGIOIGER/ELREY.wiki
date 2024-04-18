@@ -24,7 +24,7 @@ Select what you wanna do by clicking one of the options on the screen
 * Sniffer (Watch data traveling trought the specific LoRa settings)
 * Sender (Send a file containing LoRa messages to any peripheral listening on the network.)
 
-<!--- %* About (See general information of the plugin) --->
+<!---  About (See general information of the plugin) --->
 
 ## Settings Menu
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/settings.png">
@@ -32,14 +32,14 @@ Select what you wanna do by clicking one of the options on the screen
 * frequency (in MHz)
 * Bandwidth (LoRa communication allowed values)
 * Spread Factor (the speed at which the signal frequency changes across the bandwidth of a channel)
-<!--- %* Data Rate (Flag indicating if the set bits number is odd or even, none also is a valid value)
+<!--- Data Rate (Flag indicating if the set bits number is odd or even, none also is a valid value) --->
 
 ## Sniffer Menu
-Hello
+###Hello
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/sniffer.png">
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/start_sniff.png">
 
-World
+###World
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/receive.png">
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/writelog.png">
 
@@ -49,8 +49,8 @@ A succesfull comunication between flipper and another LoRa device will depend on
 ## Sender Menu
 <img width="256" alt="SenderMenu" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/lora_sender.png">
 
-<!--- %* Manual Sender (Build a packet manually and send it) --->
-<!--- %* Buffer Sender (A list with the most recent master sniffed requests, open any of them, modify it and send it) --->
+<!--- Manual Sender (Build a packet manually and send it) --->
+<!--- Buffer Sender (A list with the most recent master sniffed requests, open any of them, modify it and send it) --->
 
 ## Send LOG file
 
@@ -61,7 +61,7 @@ Browse in your files, look for a LOG file and send it.
 <img width="256" alt="Opening LOG file" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/data.png">
 <img width="256" alt="Opening LOG file" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/lora_tx.png">
 
-<!--- %* ## About --->
-<!--- %* Shows general information about this cool plugin --->
+<!--- ## About --->
+<!--- Shows general information about this cool plugin --->
  
 
