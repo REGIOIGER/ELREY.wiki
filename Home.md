@@ -35,10 +35,11 @@ Select what you wanna do by clicking one of the options on the screen
 <!--- %* Data Rate (Flag indicating if the set bits number is odd or even, none also is a valid value)
 
 ## Sniffer Menu
-
+Hello
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/sniffer.png">
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/start_sniff.png">
 
+World
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/receive.png">
 <img width="256" alt="UartSettings" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/writelog.png">
 
