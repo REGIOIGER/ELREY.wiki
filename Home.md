@@ -9,7 +9,7 @@ This plug-in includes functionalities for working with LoRa radio communication 
 # Requirements
 * Electronic Cats Flipper Addon "subGHz-LoRa"
 * Unleashed Firmware Installed on Flipper (Tested on unlshd-071e)
-![image](https://github.com/ElectronicCats/flipper-SX1262-LoRa/assets/lora_relay.png)
+![image](https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/lora_relay.png)
 
 
 # Menus description
