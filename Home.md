@@ -62,7 +62,7 @@ Browse in your files, look for a LOG file and send it.
 <img width="256" alt="Opening LOG file" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/data.png">
 <img width="256" alt="Opening LOG file" src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/lora_tx.png">
 
-%## About
-%Shows general information about this cool plugin 
+%* ## About
+%* Shows general information about this cool plugin 
 
 
